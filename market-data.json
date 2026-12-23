@@ -1,16 +1,12 @@
 {
   "source": "Yahoo Finance chart API",
-  "updatedAt": "2026-12-23T00:14:43.484006+00:00",
+  "updatedAt": "2026-12-23T19:30:01.689297+00:00",
   "refreshPolicy": "Every 30 minutes on US trading weekdays",
   "quotes": {
     "QQQ": {
-      "price": 669.19,
-      "change": 6.81,
+      "price": 674.72,
+      "change": 5.6,
       "history": [
-        {
-          "timestamp": 1797431400,
-          "close": 638.94
-        },
         {
           "timestamp": 1797517800,
           "close": 667.39
@@ -24,19 +20,15 @@
           "close": 677.99
         },
         {
-          "timestamp": 1797949800,
-          "close": 669.19
+          "timestamp": 1798036200,
+          "close": 674.72
         }
       ]
     },
     "NVDA": {
-      "price": 134.93,
-      "change": 13.18,
+      "price": 138.76,
+      "change": 12.56,
       "history": [
-        {
-          "timestamp": 1797431400,
-          "close": 123.28
-        },
         {
           "timestamp": 1797517800,
           "close": 137.77
@@ -50,19 +42,15 @@
           "close": 141.44
         },
         {
-          "timestamp": 1797949800,
-          "close": 134.93
+          "timestamp": 1798036200,
+          "close": 138.76
         }
       ]
     },
     "MSFT": {
-      "price": 458.91,
-      "change": 8.67,
+      "price": 459.01,
+      "change": 8.7,
       "history": [
-        {
-          "timestamp": 1797431400,
-          "close": 422.29
-        },
         {
           "timestamp": 1797517800,
           "close": 439.2
@@ -76,19 +64,15 @@
           "close": 458.76
         },
         {
-          "timestamp": 1797949800,
-          "close": 458.91
+          "timestamp": 1798036200,
+          "close": 459.02
         }
       ]
     },
     "AVGO": {
-      "price": 388.94,
-      "change": 11.14,
+      "price": 395.9,
+      "change": 9.76,
       "history": [
-        {
-          "timestamp": 1797431400,
-          "close": 360.68
-        },
         {
           "timestamp": 1797517800,
           "close": 389.05
@@ -102,19 +86,15 @@
           "close": 399.79
         },
         {
-          "timestamp": 1797949800,
-          "close": 388.94
+          "timestamp": 1798036200,
+          "close": 395.9
         }
       ]
     },
     "AMD": {
-      "price": 475.64,
-      "change": 14.39,
+      "price": 478.33,
+      "change": 5.26,
       "history": [
-        {
-          "timestamp": 1797431400,
-          "close": 454.45
-        },
         {
           "timestamp": 1797517800,
           "close": 507.18
@@ -128,19 +108,15 @@
           "close": 504.94
         },
         {
-          "timestamp": 1797949800,
-          "close": 475.64
+          "timestamp": 1798036200,
+          "close": 478.33
         }
       ]
     },
     "TSM": {
-      "price": 347.09,
-      "change": 9.35,
+      "price": 347.26,
+      "change": 4.16,
       "history": [
-        {
-          "timestamp": 1797431400,
-          "close": 333.4
-        },
         {
           "timestamp": 1797517800,
           "close": 357.07
@@ -154,19 +130,15 @@
           "close": 358.04
         },
         {
-          "timestamp": 1797949800,
-          "close": 347.09
+          "timestamp": 1798036200,
+          "close": 347.26
         }
       ]
     },
     "MU": {
-      "price": 773.91,
-      "change": 4.12,
+      "price": 769.37,
+      "change": -4.04,
       "history": [
-        {
-          "timestamp": 1797431400,
-          "close": 801.79
-        },
         {
           "timestamp": 1797517800,
           "close": 859.81
@@ -180,19 +152,15 @@
           "close": 800.0
         },
         {
-          "timestamp": 1797949800,
-          "close": 773.91
+          "timestamp": 1798036200,
+          "close": 769.37
         }
       ]
     },
     "ASML": {
-      "price": 1350.0,
-      "change": 6.13,
+      "price": 1356.58,
+      "change": 2.04,
       "history": [
-        {
-          "timestamp": 1797431400,
-          "close": 1329.46
-        },
         {
           "timestamp": 1797517800,
           "close": 1396.2
@@ -206,19 +174,15 @@
           "close": 1408.56
         },
         {
-          "timestamp": 1797949800,
-          "close": 1350.0
+          "timestamp": 1798036200,
+          "close": 1356.58
         }
       ]
     },
     "AMAT": {
-      "price": 299.94,
-      "change": 3.38,
+      "price": 297.92,
+      "change": -2.29,
       "history": [
-        {
-          "timestamp": 1797431400,
-          "close": 304.9
-        },
         {
           "timestamp": 1797517800,
           "close": 326.57
@@ -232,19 +196,15 @@
           "close": 317.75
         },
         {
-          "timestamp": 1797949800,
-          "close": 299.95
+          "timestamp": 1798036200,
+          "close": 297.92
         }
       ]
     },
     "LRCX": {
-      "price": 180.08,
-      "change": 5.14,
+      "price": 179.29,
+      "change": -3.02,
       "history": [
-        {
-          "timestamp": 1797431400,
-          "close": 184.87
-        },
         {
           "timestamp": 1797517800,
           "close": 199.65
@@ -258,19 +218,15 @@
           "close": 191.13
         },
         {
-          "timestamp": 1797949800,
-          "close": 180.08
+          "timestamp": 1798036200,
+          "close": 179.29
         }
       ]
     },
     "KLAC": {
-      "price": 138.4,
-      "change": 4.28,
+      "price": 138.96,
+      "change": -1.38,
       "history": [
-        {
-          "timestamp": 1797431400,
-          "close": 140.91
-        },
         {
           "timestamp": 1797517800,
           "close": 151.3
@@ -284,19 +240,15 @@
           "close": 147.04
         },
         {
-          "timestamp": 1797949800,
-          "close": 138.4
+          "timestamp": 1798036200,
+          "close": 138.96
         }
       ]
     },
     "ANET": {
-      "price": 226.3,
-      "change": 18.81,
+      "price": 230.58,
+      "change": 12.97,
       "history": [
-        {
-          "timestamp": 1797431400,
-          "close": 204.11
-        },
         {
           "timestamp": 1797517800,
           "close": 219.67
@@ -310,19 +262,15 @@
           "close": 230.67
         },
         {
-          "timestamp": 1797949800,
-          "close": 226.3
+          "timestamp": 1798036200,
+          "close": 230.58
         }
       ]
     },
     "VRT": {
-      "price": 181.71,
-      "change": 8.02,
+      "price": 184.11,
+      "change": 1.65,
       "history": [
-        {
-          "timestamp": 1797431400,
-          "close": 181.13
-        },
         {
           "timestamp": 1797517800,
           "close": 190.33
@@ -336,19 +284,15 @@
           "close": 195.08
         },
         {
-          "timestamp": 1797949800,
-          "close": 181.71
+          "timestamp": 1798036200,
+          "close": 184.11
         }
       ]
     },
     "CEG": {
-      "price": 279.81,
-      "change": 15.49,
+      "price": 281.73,
+      "change": 11.8,
       "history": [
-        {
-          "timestamp": 1797431400,
-          "close": 252.0
-        },
         {
           "timestamp": 1797517800,
           "close": 268.03
@@ -362,19 +306,15 @@
           "close": 280.73
         },
         {
-          "timestamp": 1797949800,
-          "close": 279.81
+          "timestamp": 1798036200,
+          "close": 281.73
         }
       ]
     },
     "SMH": {
-      "price": 443.85,
-      "change": 8.37,
+      "price": 446.54,
+      "change": 3.3,
       "history": [
-        {
-          "timestamp": 1797431400,
-          "close": 432.29
-        },
         {
           "timestamp": 1797517800,
           "close": 468.28
@@ -388,19 +328,15 @@
           "close": 465.93
         },
         {
-          "timestamp": 1797949800,
-          "close": 443.85
+          "timestamp": 1798036200,
+          "close": 446.54
         }
       ]
     },
     "COPX": {
-      "price": 60.26,
-      "change": 3.04,
+      "price": 60.94,
+      "change": 3.64,
       "history": [
-        {
-          "timestamp": 1797431400,
-          "close": 58.8
-        },
         {
           "timestamp": 1797517800,
           "close": 61.39
@@ -414,19 +350,15 @@
           "close": 60.88
         },
         {
-          "timestamp": 1797949800,
-          "close": 60.26
+          "timestamp": 1798036200,
+          "close": 60.94
         }
       ]
     },
     "FCX": {
-      "price": 50.8,
-      "change": 6.3,
+      "price": 51.21,
+      "change": 6.44,
       "history": [
-        {
-          "timestamp": 1797431400,
-          "close": 48.11
-        },
         {
           "timestamp": 1797517800,
           "close": 50.49
@@ -440,19 +372,15 @@
           "close": 51.53
         },
         {
-          "timestamp": 1797949800,
-          "close": 50.8
+          "timestamp": 1798036200,
+          "close": 51.21
         }
       ]
     },
     "LIT": {
-      "price": 55.57,
-      "change": 3.12,
+      "price": 55.7,
+      "change": 1.6,
       "history": [
-        {
-          "timestamp": 1797431400,
-          "close": 54.82
-        },
         {
           "timestamp": 1797517800,
           "close": 55.97
@@ -466,19 +394,15 @@
           "close": 56.27
         },
         {
-          "timestamp": 1797949800,
-          "close": 55.57
+          "timestamp": 1798036200,
+          "close": 55.7
         }
       ]
     },
     "REMX": {
-      "price": 46.59,
-      "change": 5.79,
+      "price": 48.47,
+      "change": 8.18,
       "history": [
-        {
-          "timestamp": 1797431400,
-          "close": 44.8
-        },
         {
           "timestamp": 1797517800,
           "close": 46.46
@@ -492,19 +416,15 @@
           "close": 45.93
         },
         {
-          "timestamp": 1797949800,
-          "close": 46.59
+          "timestamp": 1798036200,
+          "close": 48.47
         }
       ]
     },
     "PICK": {
-      "price": 48.88,
-      "change": 4.42,
+      "price": 49.52,
+      "change": 5.26,
       "history": [
-        {
-          "timestamp": 1797431400,
-          "close": 47.04
-        },
         {
           "timestamp": 1797517800,
           "close": 48.47
@@ -518,19 +438,15 @@
           "close": 49.01
         },
         {
-          "timestamp": 1797949800,
-          "close": 48.88
+          "timestamp": 1798036200,
+          "close": 49.51
         }
       ]
     },
     "GLD": {
-      "price": 329.68,
-      "change": -2.79,
+      "price": 330.14,
+      "change": -1.48,
       "history": [
-        {
-          "timestamp": 1797431400,
-          "close": 335.09
-        },
         {
           "timestamp": 1797517800,
           "close": 339.19
@@ -544,19 +460,15 @@
           "close": 331.29
         },
         {
-          "timestamp": 1797949800,
-          "close": 329.68
+          "timestamp": 1798036200,
+          "close": 330.14
         }
       ]
     },
     "SLV": {
-      "price": 37.42,
-      "change": -3.01,
+      "price": 37.56,
+      "change": -1.81,
       "history": [
-        {
-          "timestamp": 1797431400,
-          "close": 38.25
-        },
         {
           "timestamp": 1797517800,
           "close": 39.29
@@ -570,19 +482,15 @@
           "close": 37.9
         },
         {
-          "timestamp": 1797949800,
-          "close": 37.42
+          "timestamp": 1798036200,
+          "close": 37.56
         }
       ]
     },
     "HG=F": {
-      "price": 5.49,
-      "change": 1.48,
+      "price": 5.47,
+      "change": 1.71,
       "history": [
-        {
-          "timestamp": 1797483600,
-          "close": 5.41
-        },
         {
           "timestamp": 1797570000,
           "close": 5.38
@@ -592,8 +500,12 @@
           "close": 5.42
         },
         {
-          "timestamp": 1797984250,
-          "close": 5.49
+          "timestamp": 1797915600,
+          "close": 5.39
+        },
+        {
+          "timestamp": 1798002000,
+          "close": 5.47
         }
       ]
     }
